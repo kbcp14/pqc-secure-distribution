@@ -1,4 +1,4 @@
-# pqc-secure-distribution
+
 # PQC Secure Distribution
 
 A Python-based secure content distribution prototype exploring
