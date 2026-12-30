@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  gateway:
+    build: ./gateway
+    ports: ["8080:8080"]
+  auth:
+    build: ./auth
+    ports: ["8081:8081"]
+  content:
+    build: ./content
+    ports: ["8082:8082"]
+  verification:
+    build: ./verification
+    ports: ["8083:8083"]
+  logging:
+    build: ./logging
+    ports: ["8084:8084"]

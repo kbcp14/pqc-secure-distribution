@@ -1,0 +1,19 @@
+project: PQC Secure Distribution
+services:
+  gateway:
+    port: 8080
+  auth:
+    port: 8081
+    algorithm: JWT HS512
+    token_validity: 24h
+  content:
+    port: 8082
+    max_upload_mb: 50
+    storage: local
+  verification:
+    port: 8083
+    signing_algorithm: Dilithium3
+    hash_algorithm: SHA-256
+  logging:
+    port: 8084
+    format: structured_json
